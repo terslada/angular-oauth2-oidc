@@ -308,6 +308,7 @@ export class OAuthService extends AuthConfig implements OnDestroy {
   public loadDiscoveryDocumentAndLogin(
     options: LoginOptions & { state?: string } = null
   ): Promise<boolean> {
+    console.log('testing terslada lib');
     options = options || {};
     return this.loadDiscoveryDocumentAndTryLogin(options).then(() => {
       if (!this.hasValidIdToken() || !this.hasValidAccessToken()) {
